@@ -484,7 +484,10 @@ def check_constructor_kwarg(cm, claim):
     )
 
 
+from doctor.snippets import check_snippet_await  # noqa: E402
+
 HANDLERS = {
+    "snippet_await": check_snippet_await,
     "constructor_kwarg": check_constructor_kwarg,
     "field_required": check_field_required,
     "field_default": check_field_default,

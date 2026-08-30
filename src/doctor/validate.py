@@ -26,6 +26,8 @@ CLAIM_TYPES = {
     "constructor_kwarg": (("class", "kwarg"), ()),
     "import_path": (("name", "module"), ()),
     "behavioral": ((), ()),
+    # a defect in the code the page shows, not in the prose around it
+    "snippet_await": (("function",), ()),
 }
 
 LANGUAGES = {"python", "java", "kotlin", "go", "typescript"}

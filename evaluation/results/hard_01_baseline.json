@@ -1,0 +1,241 @@
+{
+ "label": "baseline",
+ "seeded": 15,
+ "detected": 0,
+ "detection_rate": 0.0,
+ "false_alarms": 0,
+ "by_kind": {
+  "inverted": {
+   "total": 4,
+   "caught": 0
+  },
+  "boundary": {
+   "total": 1,
+   "caught": 0
+  },
+  "truthiness": {
+   "total": 4,
+   "caught": 0
+  },
+  "missing_await": {
+   "total": 6,
+   "caught": 0
+  }
+ },
+ "missed": [
+  {
+   "kind": "inverted",
+   "line": 450,
+   "was": "override",
+   "now": "is ignored by",
+   "why_wrong": "the value does override",
+   "before": "# You can still override the default for specific agents",
+   "page": "docs/agents/llm-agents.md"
+  },
+  {
+   "kind": "inverted",
+   "line": 9,
+   "was": "override",
+   "now": "is ignored by",
+   "why_wrong": "the value does override",
+   "before": "to `runner.run_async()` or `runner.run_live()` to override default behavior.",
+   "page": "docs/runtime/runconfig.md"
+  },
+  {
+   "kind": "boundary",
+   "line": 325,
+   "was": "at or above",
+   "now": "above",
+   "why_wrong": "the code includes the boundary value",
+   "before": "production. Values at or above `sys.maxsize` raises an error.",
+   "page": "docs/runtime/runconfig.md"
+  },
+  {
+   "kind": "truthiness",
+   "line": 14,
+   "was": "return `None",
+   "now": "returns a falsy value",
+   "why_wrong": "None is not the same as any falsy value",
+   "before": "The specific method names or return types may vary slightly by SDK language (e.g., return `None` in Python, return `Opti",
+   "page": "docs/callbacks/types-of-callbacks.md"
+  },
+  {
+   "kind": "truthiness",
+   "line": 61,
+   "was": "is not `None",
+   "now": "is truthy",
+   "why_wrong": "the code tests identity against None, not truthiness",
+   "before": "`on_tool_error_callback` stop on any value that is not `None`, so an empty",
+   "page": "docs/callbacks/types-of-callbacks.md"
+  },
+  {
+   "kind": "inverted",
+   "line": 268,
+   "was": "override",
+   "now": "is ignored by",
+   "why_wrong": "the value does override",
+   "before": "as an override: the tool is skipped and `{}` becomes the tool result.",
+   "page": "docs/callbacks/types-of-callbacks.md"
+  },
+  {
+   "kind": "missing_await",
+   "line": 355,
+   "was": "await session_service.get_session(app_name=app_name, user_id=user_id, session_id=session_id)",
+   "now": "session_service.get_session(app_name=app_name, user_id=user_id, session_id=session_id)",
+   "why_wrong": "the call is async; without await this returns a coroutine and the example raises",
+   "before": "updated_session = await session_service.get_session(app_name=app_name, user_id=user_id, session_id=session_id)",
+   "page": "docs/sessions/state.md"
+  },
+  {
+   "kind": "missing_await",
+   "line": 469,
+   "was": "await session_service.append_event(session, system_event)",
+   "now": "session_service.append_event(session, system_event)",
+   "why_wrong": "the call is async; without await this returns a coroutine and the example raises",
+   "before": "await session_service.append_event(session, system_event)",
+   "page": "docs/sessions/state.md"
+  },
+  {
+   "kind": "inverted",
+   "line": 92,
+   "was": "override",
+   "now": "is ignored by",
+   "why_wrong": "the value does override",
+   "before": "The heart of any custom agent is the `runAsyncImpl` method, which you override from `BaseAgent`.",
+   "page": "docs/agents/custom-agents.md"
+  },
+  {
+   "kind": "missing_await",
+   "line": 165,
+   "was": "await runner1.session_service.create_session(app_name=APP_NAME, user_id=USER_ID, session_id=session1_id)",
+   "now": "runner1.session_service.create_session(app_name=APP_NAME, user_id=USER_ID, session_id=session1_id)",
+   "why_wrong": "the call is async; without await this returns a coroutine and the example raises",
+   "before": "await runner1.session_service.create_session(app_name=APP_NAME, user_id=USER_ID, session_id=session1_id)",
+   "page": "docs/sessions/memory.md"
+  },
+  {
+   "kind": "missing_await",
+   "line": 176,
+   "was": "await runner1.session_service.get_session(app_name=APP_NAME, user_id=USER_ID, session_id=session1_id)",
+   "now": "runner1.session_service.get_session(app_name=APP_NAME, user_id=USER_ID, session_id=session1_id)",
+   "why_wrong": "the call is async; without await this returns a coroutine and the example raises",
+   "before": "completed_session1 = await runner1.session_service.get_session(app_name=APP_NAME, user_id=USER_ID, session_id=session1_i",
+   "page": "docs/sessions/memory.md"
+  },
+  {
+   "kind": "missing_await",
+   "line": 580,
+   "was": "await context.save_artifact(filename=filename, artifact=report_artifact)",
+   "now": "context.save_artifact(filename=filename, artifact=report_artifact)",
+   "why_wrong": "the call is async; without await this returns a coroutine and the example raises",
+   "before": "version = await context.save_artifact(filename=filename, artifact=report_artifact)",
+   "page": "docs/artifacts/index.md"
+  },
+  {
+   "kind": "missing_await",
+   "line": 693,
+   "was": "await context.load_artifact(filename=filename)",
+   "now": "context.load_artifact(filename=filename)",
+   "why_wrong": "the call is async; without await this returns a coroutine and the example raises",
+   "before": "report_artifact = await context.load_artifact(filename=filename)",
+   "page": "docs/artifacts/index.md"
+  },
+  {
+   "kind": "truthiness",
+   "line": 291,
+   "was": "return None",
+   "now": "returns a falsy value",
+   "why_wrong": "None is not the same as any falsy value",
+   "before": "return None # Allow model call to proceed",
+   "page": "docs/context/index.md"
+  },
+  {
+   "kind": "truthiness",
+   "line": 686,
+   "was": "is not None",
+   "now": "is truthy",
+   "why_wrong": "the code tests identity against None, not truthiness",
+   "before": "# If exchanged_credential is not None, then there is already an exchanged credential from the auth response.",
+   "page": "docs/tools-custom/authentication.md"
+  }
+ ],
+ "all_mutations": [
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 450,
+   "kind": "inverted"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 9,
+   "kind": "inverted"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 325,
+   "kind": "boundary"
+  },
+  {
+   "page": "docs/callbacks/types-of-callbacks.md",
+   "line": 14,
+   "kind": "truthiness"
+  },
+  {
+   "page": "docs/callbacks/types-of-callbacks.md",
+   "line": 61,
+   "kind": "truthiness"
+  },
+  {
+   "page": "docs/callbacks/types-of-callbacks.md",
+   "line": 268,
+   "kind": "inverted"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 355,
+   "kind": "missing_await"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 469,
+   "kind": "missing_await"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 92,
+   "kind": "inverted"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 165,
+   "kind": "missing_await"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 176,
+   "kind": "missing_await"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 580,
+   "kind": "missing_await"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 693,
+   "kind": "missing_await"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 291,
+   "kind": "truthiness"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 686,
+   "kind": "truthiness"
+  }
+ ],
+ "clean_claims": 238,
+ "commit": "296ca77-dirty"
+}

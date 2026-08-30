@@ -109,10 +109,20 @@ def main():
         clean_rows = load_rows(a.clean)
         fa = [r for r in clean_rows if r["verdict"] == "MISMATCH"]
         # the three genuine bugs in the untouched corpus are not false alarms
+        # Real bugs in the unmodified corpus, each verified by executing the
+        # code. Counting a true finding as a false alarm understates the tool
+        # as badly as the reverse overstates it.
         known = {
             ("docs/agents/llm-agents.md", "38"),
             ("docs/tools-custom/authentication.md", "292"),
             ("docs/integrations/gke-code-executor.md", "104"),
+            # unawaited calls to genuinely async methods, confirmed by
+            # inspect.iscoroutinefunction on the live objects
+            ("docs/agents/llm-agents.md", "819"),
+            ("docs/context/index.md", "855"),
+            ("docs/context/index.md", "950"),
+            ("docs/context/index.md", "1110"),
+            ("docs/context/index.md", "1356"),
         }
         spurious = [r for r in fa if (r["page"], r["line"]) not in known]
         false_alarms = len(spurious)

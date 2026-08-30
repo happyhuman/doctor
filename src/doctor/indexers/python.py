@@ -245,6 +245,13 @@ class Indexer(ast.NodeVisitor):
                 "module": self.module,
                 "owner": self._class_stack[-1]["name"] if self._class_stack else None,
                 "is_async": is_async,
+                # An `async def` with a `yield` is an async generator: you
+                # iterate it with `async for` and must NOT await the call.
+                # Treating one as a coroutine produced a false positive on
+                # `runner.run_async(...)`, which the docs use correctly.
+                "is_async_generator": is_async and any(
+                    isinstance(x, (ast.Yield, ast.YieldFrom))
+                    for x in ast.walk(node)),
                 "params": params_of(node),
                 "returns": annotation(node.returns),
                 "docstring": ast.get_docstring(node),

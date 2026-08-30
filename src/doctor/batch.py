@@ -25,7 +25,7 @@ from doctor.extract import patterns
 
 def _check_one(page: str, docs_root: str, raw_map: dict) -> tuple[list[dict], dict]:
     """Deterministic path: extract, validate, check. No model, no network."""
-    doc = patterns.extract(page, docs_root)
+    doc = patterns.extract(page, docs_root, code_map=raw_map)
     lines = (Path(docs_root) / page).read_text(encoding="utf-8").splitlines()
     accepted, rejected = validate.validate(
         doc["claims"], lines, validate.Index(raw_map)

@@ -203,7 +203,7 @@ def constructor_calls(lines, fence_lang):
     return calls, parsed, skipped
 
 
-def extract(page_rel, docs_root):
+def extract(page_rel, docs_root, code_map=None):
     path = Path(docs_root) / page_rel
     lines = path.read_text(encoding="utf-8").splitlines()
     tab_lang, fence_lang = scan_context(lines)
@@ -292,6 +292,16 @@ def extract(page_rel, docs_root):
             language="python", source="adk-python",
             importance="medium")
 
+    # Snippet-level defects: the code in the page, not the prose about it.
+    if code_map is not None:
+        from doctor.snippets import find_unawaited
+        snip, snip_stats = find_unawaited(lines, code_map)
+        for c in snip:
+            n += 1
+            claims.append({"id": f"p{n:03d}", **c})
+    else:
+        snip_stats = {}
+
     # de-duplicate identical claims, keeping the first occurrence and counting
     seen, unique = {}, []
     for c in claims:
@@ -319,6 +329,7 @@ def extract(page_rel, docs_root):
             "lines_prose": len(lines) - code_lines,
             "python_fences_parsed": fences_parsed,
             "python_fences_unparseable": fences_skipped,
+            **snip_stats,
             "claims_raw": len(claims),
             "claims_unique": len(unique),
         },

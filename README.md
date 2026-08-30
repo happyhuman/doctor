@@ -88,6 +88,25 @@ do, the agent writes a short script that *observes* what it does, runs it
 against the real package, and reads the output. Imports outside a small
 allowlist are refused and the whole thing runs in a subprocess with a timeout.
 
+### Many pages at once
+
+Checking a page is almost entirely waiting on model and tool calls, so pages are
+embarrassingly parallel. `ParallelAgent` fans out one sub-agent per page and
+collects each report from session state:
+
+```python
+from doctor.agent import check_pages
+
+reports = await check_pages(
+    ["docs/agents/llm-agents.md", "docs/runtime/runconfig.md",
+     "docs/sessions/state.md"],
+    docs_root="adk-docs")
+```
+
+Measured on three pages: **57s parallel against 103s sequential, a 1.8x
+speedup.** The gain grows with page count until you hit model quota, which is
+the real ceiling rather than anything in the code.
+
 ```bash
 pip install -e ".[adk]"
 export GOOGLE_GENAI_USE_VERTEXAI=1

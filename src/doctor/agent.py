@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 from pathlib import Path
 from typing import Any
 
@@ -375,6 +376,97 @@ def build_agent(model: str | None = None, name: str = "doctor"):
         instruction=INSTRUCTION,
         tools=SETTLING_TOOLS + EVIDENCE_TOOLS,
     )
+
+
+def _page_prompt(page: str, docs_root: str, max_lines: int) -> str:
+    lines = (Path(docs_root) / page).read_text(encoding="utf-8").splitlines()
+    numbered = "\n".join(f"{i + 1}: {ln}" for i, ln in enumerate(lines[:max_lines]))
+    return f"Check this documentation page.\n\nPAGE: {page}\n\n{numbered}"
+
+
+def _safe_name(page: str) -> str:
+    return re.sub(r"[^a-zA-Z0-9_]", "_", page)[-48:].strip("_") or "page"
+
+
+def build_page_agent(
+    page: str, docs_root: str, model: str | None = None, max_lines: int = 400
+):
+    """An agent scoped to exactly one page, for running many at once.
+
+    The page is baked into the instruction rather than passed as a message,
+    because a ParallelAgent hands every branch the same input — so the only way
+    to give each branch a different page is to build a different agent.
+    """
+    from google.adk.agents import LlmAgent
+
+    safe = _safe_name(page)
+    return LlmAgent(
+        name=f"check_{safe}",
+        model=model or os.environ.get("DOCTOR_MODEL", "gemini-3.7-flash"),
+        description=f"Checks the claims made by {page}.",
+        instruction=INSTRUCTION + "\n\n" + _page_prompt(page, docs_root, max_lines),
+        tools=SETTLING_TOOLS + EVIDENCE_TOOLS,
+        output_key=f"report_{safe}",
+    )
+
+
+def build_parallel_agent(
+    pages: list[str],
+    docs_root: str,
+    model: str | None = None,
+    max_lines: int = 400,
+):
+    """Fan out across pages — one sub-agent per page, all running at once.
+
+    Checking a page is almost entirely waiting on model and tool calls, so pages
+    are embarrassingly parallel. ADK's ParallelAgent runs the branches
+    concurrently and collects each report into session state under its
+    `output_key`.
+    """
+    from google.adk.agents import ParallelAgent
+
+    return ParallelAgent(
+        name="doctor_parallel",
+        description=f"Checks {len(pages)} documentation pages concurrently.",
+        sub_agents=[
+            build_page_agent(p, docs_root, model, max_lines) for p in pages
+        ],
+    )
+
+
+async def check_pages(
+    pages: list[str],
+    docs_root: str,
+    model: str | None = None,
+    max_lines: int = 400,
+) -> dict[str, str]:
+    """Check several pages concurrently. Returns {page: report}."""
+    from google.adk.runners import InMemoryRunner
+    from google.genai import types
+
+    runner = InMemoryRunner(
+        agent=build_parallel_agent(pages, docs_root, model, max_lines),
+        app_name="doctor",
+    )
+    session = await runner.session_service.create_session(
+        app_name="doctor", user_id="doctor"
+    )
+    async for _ in runner.run_async(
+        user_id="doctor",
+        session_id=session.id,
+        new_message=types.Content(
+            role="user",
+            parts=[types.Part(text="Check the page you were assigned.")],
+        ),
+    ):
+        pass
+
+    final = await runner.session_service.get_session(
+        app_name="doctor", user_id="doctor", session_id=session.id
+    )
+    state = final.state if final else {}
+    return {p: state.get(f"report_{_safe_name(p)}", "") for p in pages}
+
 
 
 async def check_page(

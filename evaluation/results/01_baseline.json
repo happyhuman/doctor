@@ -1,0 +1,359 @@
+{
+ "label": "baseline",
+ "seeded": 64,
+ "detected": 63,
+ "detection_rate": 0.984375,
+ "false_alarms": 0,
+ "by_kind": {
+  "required_flip": {
+   "total": 3,
+   "caught": 2
+  },
+  "symbol_renamed": {
+   "total": 31,
+   "caught": 31
+  },
+  "default_changed": {
+   "total": 1,
+   "caught": 1
+  },
+  "module_moved": {
+   "total": 29,
+   "caught": 29
+  }
+ },
+ "missed": [
+  {
+   "kind": "required_flip",
+   "line": 38,
+   "was": "Required",
+   "now": "Optional",
+   "before": "- **`model` (Required):** Specify the underlying LLM that will power this",
+   "page": "docs/agents/llm-agents.md"
+  }
+ ],
+ "all_mutations": [
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 25,
+   "kind": "required_flip"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 38,
+   "kind": "required_flip"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 218,
+   "kind": "required_flip"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 439,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 581,
+   "kind": "default_changed"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 668,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 669,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 690,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 691,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 727,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 14,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 90,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 91,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 122,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 191,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 292,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 285,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 307,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 830,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 831,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 877,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 93,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 170,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 171,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 243,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 244,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 245,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/get-started/python.md",
+   "line": 73,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 279,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 403,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 465,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 545,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 546,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 547,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 71,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 118,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 119,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 120,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 121,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 122,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 170,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 171,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 172,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 173,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 446,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 447,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 27,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 138,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 139,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 140,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 214,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 278,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 179,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 180,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 198,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 202,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 203,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 204,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 102,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 103,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 104,
+   "kind": "symbol_renamed"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 105,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 133,
+   "kind": "module_moved"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 134,
+   "kind": "module_moved"
+  }
+ ],
+ "clean_claims": 238,
+ "commit": "cbfe784-dirty"
+}

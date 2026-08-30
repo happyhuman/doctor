@@ -38,6 +38,12 @@ COLUMNS = [
     "settled_by",
     "revision",
     "extractor",
+    # Every line the same claim appears on. A wrong statement repeated six times
+    # is one finding but six edits, and the writer needs all six.
+    "occurrences",
+    "doctor_version",
+    "doctor_variant",
+    "doctor_commit",
 ]
 
 ORDER = ["MISMATCH", "UNRESOLVED", "MATCH", "NOT_CHECKED"]
@@ -72,9 +78,14 @@ CONF = {
 
 
 def rows_from_results(
-    page: str, results: list[dict], revision: str = "", settled_by: str = "lookup"
+    page: str,
+    results: list[dict],
+    revision: str = "",
+    settled_by: str = "lookup",
+    stamp: dict | None = None,
 ) -> list[dict]:
     """Flatten one page's results into CSV rows."""
+    stamp = stamp or {}
     out = []
     for r in results:
         ev = r.get("evidence") or {}
@@ -102,6 +113,11 @@ def rows_from_results(
                 ),
                 "revision": revision,
                 "extractor": r.get("extractor", ""),
+                "occurrences": " ".join(
+                    str(x) for x in (r.get("occurrences") or [])),
+                "doctor_version": stamp.get("doctor_version", ""),
+                "doctor_variant": stamp.get("doctor_variant", ""),
+                "doctor_commit": stamp.get("doctor_commit", ""),
             }
         )
     return out
@@ -271,6 +287,10 @@ def _card(r: dict) -> str:
         + "</div>",
     ]
 
+    occ = [o for o in (r.get("occurrences") or "").split() if o != str(r["line"])]
+    if occ:
+        p.append(f'<div class="loc">also on line{"s" if len(occ) > 1 else ""} '
+                 f'{", ".join(occ)}</div>')
     if r.get("reason"):
         p.append(
             f'<div class="lbl">Verdict</div>'

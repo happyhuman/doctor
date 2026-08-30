@@ -1,0 +1,3143 @@
+{
+ "package": "google.adk",
+ "revision": "024c4fc9273a177df71c750b09f034f0d5fdff4c",
+ "pages": [
+  "docs/agents/llm-agents.md",
+  "docs/runtime/runconfig.md",
+  "docs/callbacks/types-of-callbacks.md",
+  "docs/tools-custom/function-tools.md",
+  "docs/sessions/state.md",
+  "docs/get-started/python.md",
+  "docs/agents/custom-agents.md",
+  "docs/sessions/memory.md",
+  "docs/artifacts/index.md",
+  "docs/context/index.md",
+  "docs/tools-custom/authentication.md",
+  "docs/integrations/gke-code-executor.md"
+ ],
+ "counts": {
+  "TRUE": 222,
+  "FALSE": 3,
+  "UNKNOWN": 13
+ },
+ "claims": [
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 25,
+   "type": "field_required",
+   "subject": {
+    "class": "LlmAgent",
+    "field": "name"
+   },
+   "asserts": {
+    "required": true
+   },
+   "text": "The `name` parameter is required.",
+   "label": "TRUE",
+   "oracle_reason": "pydantic is_required()=True"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 32,
+   "type": "field_required",
+   "subject": {
+    "class": "LlmAgent",
+    "field": "description"
+   },
+   "asserts": {
+    "required": false
+   },
+   "text": "The `description` parameter is optional.",
+   "label": "TRUE",
+   "oracle_reason": "pydantic is_required()=False"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 38,
+   "type": "field_required",
+   "subject": {
+    "class": "LlmAgent",
+    "field": "model"
+   },
+   "asserts": {
+    "required": true
+   },
+   "text": "The `model` parameter is required.",
+   "label": "FALSE",
+   "oracle_reason": "pydantic is_required()=False"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 218,
+   "type": "field_required",
+   "subject": {
+    "class": "LlmAgent",
+    "field": "tools"
+   },
+   "asserts": {
+    "required": false
+   },
+   "text": "The `tools` parameter is optional.",
+   "label": "TRUE",
+   "oracle_reason": "pydantic is_required()=False"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 354,
+   "type": "field_required",
+   "subject": {
+    "class": "LlmAgent",
+    "field": "generate_content_config"
+   },
+   "asserts": {
+    "required": false
+   },
+   "text": "The `generate_content_config` parameter is optional.",
+   "label": "TRUE",
+   "oracle_reason": "pydantic is_required()=False"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 439,
+   "type": "import_path",
+   "subject": {
+    "name": "LlmAgent",
+    "module": "agents"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` can be imported from `google.adk.agents`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.LlmAgent exists"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 464,
+   "type": "field_required",
+   "subject": {
+    "class": "LlmAgent",
+    "field": "input_schema"
+   },
+   "asserts": {
+    "required": false
+   },
+   "text": "The `input_schema` parameter is optional.",
+   "label": "TRUE",
+   "oracle_reason": "pydantic is_required()=False"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 469,
+   "type": "field_required",
+   "subject": {
+    "class": "LlmAgent",
+    "field": "output_schema"
+   },
+   "asserts": {
+    "required": false
+   },
+   "text": "The `output_schema` parameter is optional.",
+   "label": "TRUE",
+   "oracle_reason": "pydantic is_required()=False"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 483,
+   "type": "field_required",
+   "subject": {
+    "class": "LlmAgent",
+    "field": "output_key"
+   },
+   "asserts": {
+    "required": false
+   },
+   "text": "The `output_key` parameter is optional.",
+   "label": "TRUE",
+   "oracle_reason": "pydantic is_required()=False"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 581,
+   "type": "field_default",
+   "subject": {
+    "class": "LlmAgent",
+    "field": "include_contents"
+   },
+   "asserts": {
+    "default": "'default'"
+   },
+   "text": "`include_contents` defaults to `'default'`.",
+   "label": "TRUE",
+   "oracle_reason": "actual default 'default'"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 581,
+   "type": "field_required",
+   "subject": {
+    "class": "LlmAgent",
+    "field": "include_contents"
+   },
+   "asserts": {
+    "required": false
+   },
+   "text": "The `include_contents` parameter is optional.",
+   "label": "TRUE",
+   "oracle_reason": "pydantic is_required()=False"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 654,
+   "type": "field_required",
+   "subject": {
+    "class": "LlmAgent",
+    "field": "planner"
+   },
+   "asserts": {
+    "required": false
+   },
+   "text": "The `planner` parameter is optional.",
+   "label": "TRUE",
+   "oracle_reason": "pydantic is_required()=False"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 668,
+   "type": "import_path",
+   "subject": {
+    "name": "Agent",
+    "module": "__init__"
+   },
+   "asserts": null,
+   "text": "`Agent` can be imported from `google.adk`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.Agent exists"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 669,
+   "type": "import_path",
+   "subject": {
+    "name": "BuiltInPlanner",
+    "module": "planners"
+   },
+   "asserts": null,
+   "text": "`BuiltInPlanner` can be imported from `google.adk.planners`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.planners.BuiltInPlanner exists"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 691,
+   "type": "import_path",
+   "subject": {
+    "name": "PlanReActPlanner",
+    "module": "planners"
+   },
+   "asserts": null,
+   "text": "`PlanReActPlanner` can be imported from `google.adk.planners`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.planners.PlanReActPlanner exists"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 727,
+   "type": "import_path",
+   "subject": {
+    "name": "LlmAgent",
+    "module": "agents.llm_agent"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` can be imported from `google.adk.agents.llm_agent`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.llm_agent.LlmAgent exists"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 728,
+   "type": "import_path",
+   "subject": {
+    "name": "Runner",
+    "module": "runners"
+   },
+   "asserts": null,
+   "text": "`Runner` can be imported from `google.adk.runners`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.runners.Runner exists"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 729,
+   "type": "import_path",
+   "subject": {
+    "name": "InMemorySessionService",
+    "module": "sessions"
+   },
+   "asserts": null,
+   "text": "`InMemorySessionService` can be imported from `google.adk.sessions`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.sessions.InMemorySessionService exists"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 730,
+   "type": "import_path",
+   "subject": {
+    "name": "InMemoryArtifactService",
+    "module": "artifacts.in_memory_artifact_service"
+   },
+   "asserts": null,
+   "text": "`InMemoryArtifactService` can be imported from `google.adk.artifacts.in_memory_artifact_service`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.artifacts.in_memory_artifact_service.InMemoryArtifactService exists"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 731,
+   "type": "import_path",
+   "subject": {
+    "name": "BasePlanner",
+    "module": "planners"
+   },
+   "asserts": null,
+   "text": "`BasePlanner` can be imported from `google.adk.planners`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.planners.BasePlanner exists"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 732,
+   "type": "import_path",
+   "subject": {
+    "name": "LlmRequest",
+    "module": "models"
+   },
+   "asserts": null,
+   "text": "`LlmRequest` can be imported from `google.adk.models`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.models.LlmRequest exists"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 842,
+   "type": "field_required",
+   "subject": {
+    "class": "LlmAgent",
+    "field": "code_executor"
+   },
+   "asserts": {
+    "required": false
+   },
+   "text": "The `code_executor` parameter is optional.",
+   "label": "TRUE",
+   "oracle_reason": "pydantic is_required()=False"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 48,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "model"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `model` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 48,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "name"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 48,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "description"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `description` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 135,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "instruction"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `instruction` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 245,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "tools"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `tools` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 364,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "generate_content_config"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `generate_content_config` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 503,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "output_schema"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `output_schema` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 503,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "output_key"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `output_key` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 591,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "include_contents"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `include_contents` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 672,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "model"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `model` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 672,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "planner"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `planner` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 674,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "BuiltInPlanner",
+    "kwarg": "thinking_config"
+   },
+   "asserts": null,
+   "text": "`BuiltInPlanner` accepts a `thinking_config` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 809,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "planner"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `planner` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 820,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "agent"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `agent` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 820,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "app_name"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `app_name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/agents/llm-agents.md",
+   "line": 820,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "session_service"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `session_service` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 14,
+   "type": "import_path",
+   "subject": {
+    "name": "RunConfig",
+    "module": "agents.run_config"
+   },
+   "asserts": null,
+   "text": "`RunConfig` can be imported from `google.adk.agents.run_config`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.run_config.RunConfig exists"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 14,
+   "type": "import_path",
+   "subject": {
+    "name": "StreamingMode",
+    "module": "agents.run_config"
+   },
+   "asserts": null,
+   "text": "`StreamingMode` can be imported from `google.adk.agents.run_config`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.run_config.StreamingMode exists"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 91,
+   "type": "import_path",
+   "subject": {
+    "name": "GetSessionConfig",
+    "module": "sessions.base_session_service"
+   },
+   "asserts": null,
+   "text": "`GetSessionConfig` can be imported from `google.adk.sessions.base_session_service`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.sessions.base_session_service.GetSessionConfig exists"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 292,
+   "type": "import_path",
+   "subject": {
+    "name": "ToolThreadPoolConfig",
+    "module": "agents.run_config"
+   },
+   "asserts": null,
+   "text": "`ToolThreadPoolConfig` can be imported from `google.adk.agents.run_config`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.run_config.ToolThreadPoolConfig exists"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 16,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "RunConfig",
+    "kwarg": "streaming_mode"
+   },
+   "asserts": null,
+   "text": "`RunConfig` accepts a `streaming_mode` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 16,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "RunConfig",
+    "kwarg": "max_llm_calls"
+   },
+   "asserts": null,
+   "text": "`RunConfig` accepts a `max_llm_calls` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 93,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "RunConfig",
+    "kwarg": "get_session_config"
+   },
+   "asserts": null,
+   "text": "`RunConfig` accepts a `get_session_config` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 94,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "GetSessionConfig",
+    "kwarg": "num_recent_events"
+   },
+   "asserts": null,
+   "text": "`GetSessionConfig` accepts a `num_recent_events` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 124,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "RunConfig",
+    "kwarg": "support_cfc"
+   },
+   "asserts": null,
+   "text": "`RunConfig` accepts a `support_cfc` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 194,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "RunConfig",
+    "kwarg": "speech_config"
+   },
+   "asserts": null,
+   "text": "`RunConfig` accepts a `speech_config` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 194,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "RunConfig",
+    "kwarg": "response_modalities"
+   },
+   "asserts": null,
+   "text": "`RunConfig` accepts a `response_modalities` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 294,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "RunConfig",
+    "kwarg": "save_live_blob"
+   },
+   "asserts": null,
+   "text": "`RunConfig` accepts a `save_live_blob` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 294,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "RunConfig",
+    "kwarg": "tool_thread_pool_config"
+   },
+   "asserts": null,
+   "text": "`RunConfig` accepts a `tool_thread_pool_config` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/runtime/runconfig.md",
+   "line": 296,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "ToolThreadPoolConfig",
+    "kwarg": "max_workers"
+   },
+   "asserts": null,
+   "text": "`ToolThreadPoolConfig` accepts a `max_workers` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/callbacks/types-of-callbacks.md",
+   "line": 68,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "name"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/callbacks/types-of-callbacks.md",
+   "line": 68,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "model"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `model` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/callbacks/types-of-callbacks.md",
+   "line": 68,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "before_model_callback"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `before_model_callback` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 285,
+   "type": "import_path",
+   "subject": {
+    "name": "ToolContext",
+    "module": "tools"
+   },
+   "asserts": null,
+   "text": "`ToolContext` can be imported from `google.adk.tools`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.ToolContext exists"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 830,
+   "type": "import_path",
+   "subject": {
+    "name": "Agent",
+    "module": "agents"
+   },
+   "asserts": null,
+   "text": "`Agent` can be imported from `google.adk.agents`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.Agent exists"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 831,
+   "type": "import_path",
+   "subject": {
+    "name": "AgentTool",
+    "module": "tools"
+   },
+   "asserts": null,
+   "text": "`AgentTool` can be imported from `google.adk.tools`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.AgentTool exists"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 877,
+   "type": "import_path",
+   "subject": {
+    "name": "agent_tool",
+    "module": "tools"
+   },
+   "asserts": null,
+   "text": "`agent_tool` can be imported from `google.adk.tools`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.agent_tool exists"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 727,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "AgentTool",
+    "kwarg": "agent"
+   },
+   "asserts": null,
+   "text": "`AgentTool` accepts a `agent` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 833,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "model"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `model` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 833,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "name"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 833,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "instruction"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `instruction` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 844,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "AgentTool",
+    "kwarg": "propagate_grounding_metadata"
+   },
+   "asserts": null,
+   "text": "`AgentTool` accepts a `propagate_grounding_metadata` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 850,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "description"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `description` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 850,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "tools"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `tools` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/function-tools.md",
+   "line": 889,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "AgentTool",
+    "kwarg": "include_plugins"
+   },
+   "asserts": null,
+   "text": "`AgentTool` accepts a `include_plugins` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 93,
+   "type": "import_path",
+   "subject": {
+    "name": "LlmAgent",
+    "module": "agents"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` can be imported from `google.adk.agents`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.LlmAgent exists"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 171,
+   "type": "import_path",
+   "subject": {
+    "name": "ReadonlyContext",
+    "module": "agents.readonly_context"
+   },
+   "asserts": null,
+   "text": "`ReadonlyContext` can be imported from `google.adk.agents.readonly_context`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.readonly_context.ReadonlyContext exists"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 245,
+   "type": "import_path",
+   "subject": {
+    "name": "instructions_utils",
+    "module": "utils"
+   },
+   "asserts": null,
+   "text": "`instructions_utils` can be imported from `google.adk.utils`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.utils.instructions_utils exists"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 318,
+   "type": "import_path",
+   "subject": {
+    "name": "InMemorySessionService",
+    "module": "sessions"
+   },
+   "asserts": null,
+   "text": "`InMemorySessionService` can be imported from `google.adk.sessions`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.sessions.InMemorySessionService exists"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 318,
+   "type": "import_path",
+   "subject": {
+    "name": "Session",
+    "module": "sessions"
+   },
+   "asserts": null,
+   "text": "`Session` can be imported from `google.adk.sessions`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.sessions.Session exists"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 319,
+   "type": "import_path",
+   "subject": {
+    "name": "Runner",
+    "module": "runners"
+   },
+   "asserts": null,
+   "text": "`Runner` can be imported from `google.adk.runners`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.runners.Runner exists"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 433,
+   "type": "import_path",
+   "subject": {
+    "name": "Event",
+    "module": "events"
+   },
+   "asserts": null,
+   "text": "`Event` can be imported from `google.adk.events`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.events.Event exists"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 433,
+   "type": "import_path",
+   "subject": {
+    "name": "EventActions",
+    "module": "events"
+   },
+   "asserts": null,
+   "text": "`EventActions` can be imported from `google.adk.events`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.events.EventActions exists"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 573,
+   "type": "import_path",
+   "subject": {
+    "name": "CallbackContext",
+    "module": "agents.callback_context"
+   },
+   "asserts": null,
+   "text": "`CallbackContext` can be imported from `google.adk.agents.callback_context`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.callback_context.CallbackContext exists"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 95,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "name"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 95,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "model"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `model` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 95,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "instruction"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `instruction` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 323,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "output_key"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `output_key` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 333,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "agent"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `agent` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 333,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "app_name"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `app_name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 333,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "session_service"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `session_service` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 458,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "EventActions",
+    "kwarg": "state_delta"
+   },
+   "asserts": null,
+   "text": "`EventActions` accepts a `state_delta` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 460,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Event",
+    "kwarg": "invocation_id"
+   },
+   "asserts": null,
+   "text": "`Event` accepts a `invocation_id` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 460,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Event",
+    "kwarg": "author"
+   },
+   "asserts": null,
+   "text": "`Event` accepts a `author` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 460,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Event",
+    "kwarg": "actions"
+   },
+   "asserts": null,
+   "text": "`Event` accepts a `actions` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/state.md",
+   "line": 460,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Event",
+    "kwarg": "timestamp"
+   },
+   "asserts": null,
+   "text": "`Event` accepts a `timestamp` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/get-started/python.md",
+   "line": 73,
+   "type": "import_path",
+   "subject": {
+    "name": "Agent",
+    "module": "agents.llm_agent"
+   },
+   "asserts": null,
+   "text": "`Agent` can be imported from `google.adk.agents.llm_agent`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.llm_agent.Agent exists"
+  },
+  {
+   "page": "docs/get-started/python.md",
+   "line": 80,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "model"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `model` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/get-started/python.md",
+   "line": 80,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "name"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/get-started/python.md",
+   "line": 80,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "description"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `description` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/get-started/python.md",
+   "line": 80,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "instruction"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `instruction` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/get-started/python.md",
+   "line": 80,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "tools"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `tools` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 279,
+   "type": "import_path",
+   "subject": {
+    "name": "LlmAgent",
+    "module": "agents"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` can be imported from `google.adk.agents`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.LlmAgent exists"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 279,
+   "type": "import_path",
+   "subject": {
+    "name": "BaseAgent",
+    "module": "agents"
+   },
+   "asserts": null,
+   "text": "`BaseAgent` can be imported from `google.adk.agents`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.BaseAgent exists"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 403,
+   "type": "import_path",
+   "subject": {
+    "name": "SequentialAgent",
+    "module": "agents"
+   },
+   "asserts": null,
+   "text": "`SequentialAgent` can be imported from `google.adk.agents`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.SequentialAgent exists"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 465,
+   "type": "import_path",
+   "subject": {
+    "name": "ParallelAgent",
+    "module": "agents"
+   },
+   "asserts": null,
+   "text": "`ParallelAgent` can be imported from `google.adk.agents`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.ParallelAgent exists"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 545,
+   "type": "import_path",
+   "subject": {
+    "name": "LoopAgent",
+    "module": "agents"
+   },
+   "asserts": null,
+   "text": "`LoopAgent` can be imported from `google.adk.agents`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.LoopAgent exists"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 546,
+   "type": "import_path",
+   "subject": {
+    "name": "Event",
+    "module": "events"
+   },
+   "asserts": null,
+   "text": "`Event` can be imported from `google.adk.events`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.events.Event exists"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 546,
+   "type": "import_path",
+   "subject": {
+    "name": "EventActions",
+    "module": "events"
+   },
+   "asserts": null,
+   "text": "`EventActions` can be imported from `google.adk.events`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.events.EventActions exists"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 547,
+   "type": "import_path",
+   "subject": {
+    "name": "InvocationContext",
+    "module": "agents.invocation_context"
+   },
+   "asserts": null,
+   "text": "`InvocationContext` can be imported from `google.adk.agents.invocation_context`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.invocation_context.InvocationContext exists"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 868,
+   "type": "import_path",
+   "subject": {
+    "name": "Event",
+    "module": "__init__"
+   },
+   "asserts": null,
+   "text": "`Event` can be imported from `google.adk`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.Event exists"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 870,
+   "type": "import_path",
+   "subject": {
+    "name": "agent_tool",
+    "module": "tools"
+   },
+   "asserts": null,
+   "text": "`agent_tool` can be imported from `google.adk.tools`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.agent_tool exists"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 283,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "name"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 283,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "model"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `model` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 284,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "BaseAgent",
+    "kwarg": "name"
+   },
+   "asserts": null,
+   "text": "`BaseAgent` accepts a `name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 288,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "description"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `description` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 288,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "sub_agents"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `sub_agents` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 405,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "output_key"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `output_key` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 406,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "instruction"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `instruction` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 408,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "SequentialAgent",
+    "kwarg": "name"
+   },
+   "asserts": null,
+   "text": "`SequentialAgent` accepts a `name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 408,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "SequentialAgent",
+    "kwarg": "sub_agents"
+   },
+   "asserts": null,
+   "text": "`SequentialAgent` accepts a `sub_agents` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 470,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "ParallelAgent",
+    "kwarg": "name"
+   },
+   "asserts": null,
+   "text": "`ParallelAgent` accepts a `name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 470,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "ParallelAgent",
+    "kwarg": "sub_agents"
+   },
+   "asserts": null,
+   "text": "`ParallelAgent` accepts a `sub_agents` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 558,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LoopAgent",
+    "kwarg": "name"
+   },
+   "asserts": null,
+   "text": "`LoopAgent` accepts a `name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 558,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LoopAgent",
+    "kwarg": "max_iterations"
+   },
+   "asserts": null,
+   "text": "`LoopAgent` accepts a `max_iterations` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 558,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LoopAgent",
+    "kwarg": "sub_agents"
+   },
+   "asserts": null,
+   "text": "`LoopAgent` accepts a `sub_agents` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 554,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Event",
+    "kwarg": "author"
+   },
+   "asserts": null,
+   "text": "`Event` accepts a `author` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 554,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Event",
+    "kwarg": "actions"
+   },
+   "asserts": null,
+   "text": "`Event` accepts a `actions` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 554,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "EventActions",
+    "kwarg": "escalate"
+   },
+   "asserts": null,
+   "text": "`EventActions` accepts a `escalate` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 888,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "AgentTool",
+    "kwarg": "agent"
+   },
+   "asserts": null,
+   "text": "`AgentTool` accepts a `agent` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 892,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "tools"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `tools` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/agents/custom-agents.md",
+   "line": 884,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Event",
+    "kwarg": "content"
+   },
+   "asserts": null,
+   "text": "`Event` accepts a `content` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 71,
+   "type": "import_path",
+   "subject": {
+    "name": "InMemoryMemoryService",
+    "module": "memory"
+   },
+   "asserts": null,
+   "text": "`InMemoryMemoryService` can be imported from `google.adk.memory`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.memory.InMemoryMemoryService exists"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 118,
+   "type": "import_path",
+   "subject": {
+    "name": "LlmAgent",
+    "module": "agents"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` can be imported from `google.adk.agents`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.LlmAgent exists"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 119,
+   "type": "import_path",
+   "subject": {
+    "name": "InMemorySessionService",
+    "module": "sessions"
+   },
+   "asserts": null,
+   "text": "`InMemorySessionService` can be imported from `google.adk.sessions`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.sessions.InMemorySessionService exists"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 119,
+   "type": "import_path",
+   "subject": {
+    "name": "Session",
+    "module": "sessions"
+   },
+   "asserts": null,
+   "text": "`Session` can be imported from `google.adk.sessions`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.sessions.Session exists"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 121,
+   "type": "import_path",
+   "subject": {
+    "name": "Runner",
+    "module": "runners"
+   },
+   "asserts": null,
+   "text": "`Runner` can be imported from `google.adk.runners`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.runners.Runner exists"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 122,
+   "type": "import_path",
+   "subject": {
+    "name": "load_memory",
+    "module": "tools"
+   },
+   "asserts": null,
+   "text": "`load_memory` can be imported from `google.adk.tools`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.load_memory exists"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 240,
+   "type": "import_path",
+   "subject": {
+    "name": "ToolContext",
+    "module": "tools"
+   },
+   "asserts": null,
+   "text": "`ToolContext` can be imported from `google.adk.tools`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.ToolContext exists"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 326,
+   "type": "import_path",
+   "subject": {
+    "name": "VertexAiMemoryBankService",
+    "module": "memory"
+   },
+   "asserts": null,
+   "text": "`VertexAiMemoryBankService` can be imported from `google.adk.memory`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.memory.VertexAiMemoryBankService exists"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 327,
+   "type": "import_path",
+   "subject": {
+    "name": "MemoryEntry",
+    "module": "memory.memory_entry"
+   },
+   "asserts": null,
+   "text": "`MemoryEntry` can be imported from `google.adk.memory.memory_entry`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.memory.memory_entry.MemoryEntry exists"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 434,
+   "type": "import_path",
+   "subject": {
+    "name": "VertexAiRagMemoryService",
+    "module": "memory"
+   },
+   "asserts": null,
+   "text": "`VertexAiRagMemoryService` can be imported from `google.adk.memory`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.memory.VertexAiRagMemoryService exists"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 463,
+   "type": "import_path",
+   "subject": {
+    "name": "Agent",
+    "module": "agents"
+   },
+   "asserts": null,
+   "text": "`Agent` can be imported from `google.adk.agents`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.Agent exists"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 464,
+   "type": "import_path",
+   "subject": {
+    "name": "preload_memory",
+    "module": "tools"
+   },
+   "asserts": null,
+   "text": "`preload_memory` can be imported from `google.adk.tools`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.preload_memory exists"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 132,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "model"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `model` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 132,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "name"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 132,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "instruction"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `instruction` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 139,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "tools"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `tools` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 157,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "agent"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `agent` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 157,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "app_name"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `app_name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 157,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "session_service"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `session_service` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 157,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "memory_service"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `memory_service` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 336,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "MemoryEntry",
+    "kwarg": "content"
+   },
+   "asserts": null,
+   "text": "`MemoryEntry` accepts a `content` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 436,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "VertexAiRagMemoryService",
+    "kwarg": "rag_corpus"
+   },
+   "asserts": null,
+   "text": "`VertexAiRagMemoryService` accepts a `rag_corpus` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 436,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "VertexAiRagMemoryService",
+    "kwarg": "similarity_top_k"
+   },
+   "asserts": null,
+   "text": "`VertexAiRagMemoryService` accepts a `similarity_top_k` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 436,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "VertexAiRagMemoryService",
+    "kwarg": "vector_distance_threshold"
+   },
+   "asserts": null,
+   "text": "`VertexAiRagMemoryService` accepts a `vector_distance_threshold` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 466,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "model"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `model` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 466,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "name"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 466,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "instruction"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `instruction` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 466,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "tools"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `tools` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/sessions/memory.md",
+   "line": 536,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Agent",
+    "kwarg": "after_agent_callback"
+   },
+   "asserts": null,
+   "text": "`Agent` accepts a `after_agent_callback` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 170,
+   "type": "import_path",
+   "subject": {
+    "name": "Runner",
+    "module": "runners"
+   },
+   "asserts": null,
+   "text": "`Runner` can be imported from `google.adk.runners`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.runners.Runner exists"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 171,
+   "type": "import_path",
+   "subject": {
+    "name": "InMemoryArtifactService",
+    "module": "artifacts"
+   },
+   "asserts": null,
+   "text": "`InMemoryArtifactService` can be imported from `google.adk.artifacts`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.artifacts.InMemoryArtifactService exists"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 172,
+   "type": "import_path",
+   "subject": {
+    "name": "LlmAgent",
+    "module": "agents"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` can be imported from `google.adk.agents`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.LlmAgent exists"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 173,
+   "type": "import_path",
+   "subject": {
+    "name": "InMemorySessionService",
+    "module": "sessions"
+   },
+   "asserts": null,
+   "text": "`InMemorySessionService` can be imported from `google.adk.sessions`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.sessions.InMemorySessionService exists"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 569,
+   "type": "import_path",
+   "subject": {
+    "name": "CallbackContext",
+    "module": "agents.callback_context"
+   },
+   "asserts": null,
+   "text": "`CallbackContext` can be imported from `google.adk.agents.callback_context`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.callback_context.CallbackContext exists"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 877,
+   "type": "import_path",
+   "subject": {
+    "name": "LoadArtifactsTool",
+    "module": "tools.load_artifacts_tool"
+   },
+   "asserts": null,
+   "text": "`LoadArtifactsTool` can be imported from `google.adk.tools.load_artifacts_tool`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.load_artifacts_tool.LoadArtifactsTool exists"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 937,
+   "type": "import_path",
+   "subject": {
+    "name": "ToolContext",
+    "module": "tools.tool_context"
+   },
+   "asserts": null,
+   "text": "`ToolContext` can be imported from `google.adk.tools.tool_context`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.tool_context.ToolContext exists"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 1190,
+   "type": "import_path",
+   "subject": {
+    "name": "GcsArtifactService",
+    "module": "artifacts"
+   },
+   "asserts": null,
+   "text": "`GcsArtifactService` can be imported from `google.adk.artifacts`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.artifacts.GcsArtifactService exists"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 31,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Blob",
+    "kwarg": "mime_type"
+   },
+   "asserts": null,
+   "text": "`Blob` accepts a `mime_type` argument.",
+   "label": "UNKNOWN",
+   "oracle_reason": "no inspectable signature"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 31,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Blob",
+    "kwarg": "data"
+   },
+   "asserts": null,
+   "text": "`Blob` accepts a `data` argument.",
+   "label": "UNKNOWN",
+   "oracle_reason": "no inspectable signature"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 176,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "name"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 176,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "model"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `model` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 180,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "agent"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `agent` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 180,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "app_name"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `app_name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 180,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "session_service"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `session_service` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 180,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "artifact_service"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `artifact_service` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 879,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "instruction"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `instruction` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 879,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "tools"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `tools` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/artifacts/index.md",
+   "line": 1196,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "GcsArtifactService",
+    "kwarg": "bucket_name"
+   },
+   "asserts": null,
+   "text": "`GcsArtifactService` accepts a `bucket_name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 27,
+   "type": "import_path",
+   "subject": {
+    "name": "Runner",
+    "module": "__init__"
+   },
+   "asserts": null,
+   "text": "`Runner` can be imported from `google.adk`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.Runner exists"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 138,
+   "type": "import_path",
+   "subject": {
+    "name": "BaseAgent",
+    "module": "agents"
+   },
+   "asserts": null,
+   "text": "`BaseAgent` can be imported from `google.adk.agents`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.BaseAgent exists"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 139,
+   "type": "import_path",
+   "subject": {
+    "name": "InvocationContext",
+    "module": "agents.invocation_context"
+   },
+   "asserts": null,
+   "text": "`InvocationContext` can be imported from `google.adk.agents.invocation_context`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.invocation_context.InvocationContext exists"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 140,
+   "type": "import_path",
+   "subject": {
+    "name": "Event",
+    "module": "events"
+   },
+   "asserts": null,
+   "text": "`Event` can be imported from `google.adk.events`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.events.Event exists"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 214,
+   "type": "import_path",
+   "subject": {
+    "name": "ReadonlyContext",
+    "module": "agents.readonly_context"
+   },
+   "asserts": null,
+   "text": "`ReadonlyContext` can be imported from `google.adk.agents.readonly_context`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.readonly_context.ReadonlyContext exists"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 278,
+   "type": "import_path",
+   "subject": {
+    "name": "Context",
+    "module": "agents.context"
+   },
+   "asserts": null,
+   "text": "`Context` can be imported from `google.adk.agents.context`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.context.Context exists"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 279,
+   "type": "import_path",
+   "subject": {
+    "name": "LlmRequest",
+    "module": "models"
+   },
+   "asserts": null,
+   "text": "`LlmRequest` can be imported from `google.adk.models`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.models.LlmRequest exists"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 359,
+   "type": "import_path",
+   "subject": {
+    "name": "ToolContext",
+    "module": "tools"
+   },
+   "asserts": null,
+   "text": "`ToolContext` can be imported from `google.adk.tools`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.ToolContext exists"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 1175,
+   "type": "import_path",
+   "subject": {
+    "name": "AuthConfig",
+    "module": "auth"
+   },
+   "asserts": null,
+   "text": "`AuthConfig` can be imported from `google.adk.auth`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.auth.AuthConfig exists"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 30,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "app_name"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `app_name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 30,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "agent"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `agent` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 30,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "session_service"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `session_service` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 30,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Runner",
+    "kwarg": "artifact_service"
+   },
+   "asserts": null,
+   "text": "`Runner` accepts a `artifact_service` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 1448,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Event",
+    "kwarg": "author"
+   },
+   "asserts": null,
+   "text": "`Event` accepts a `author` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 1448,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Event",
+    "kwarg": "invocation_id"
+   },
+   "asserts": null,
+   "text": "`Event` accepts a `invocation_id` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/context/index.md",
+   "line": 1448,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "Event",
+    "kwarg": "content"
+   },
+   "asserts": null,
+   "text": "`Event` accepts a `content` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 179,
+   "type": "import_path",
+   "subject": {
+    "name": "token_to_scheme_credential",
+    "module": "tools.openapi_tool.auth.auth_helpers"
+   },
+   "asserts": null,
+   "text": "`token_to_scheme_credential` can be imported from `google.adk.tools.openapi_tool.auth.auth_helpers`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.openapi_tool.auth.auth_helpers.token_to_scheme_credential exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 180,
+   "type": "import_path",
+   "subject": {
+    "name": "OpenAPIToolset",
+    "module": "tools.openapi_tool.openapi_spec_parser.openapi_toolset"
+   },
+   "asserts": null,
+   "text": "`OpenAPIToolset` can be imported from `google.adk.tools.openapi_tool.openapi_spec_parser.openapi_toolset`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.openapi_tool.openapi_spec_parser.openapi_toolset.OpenAPIToolset exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 202,
+   "type": "import_path",
+   "subject": {
+    "name": "AuthCredential",
+    "module": "auth"
+   },
+   "asserts": null,
+   "text": "`AuthCredential` can be imported from `google.adk.auth`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.auth.AuthCredential exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 203,
+   "type": "import_path",
+   "subject": {
+    "name": "AuthCredentialTypes",
+    "module": "auth"
+   },
+   "asserts": null,
+   "text": "`AuthCredentialTypes` can be imported from `google.adk.auth`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.auth.AuthCredentialTypes exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 204,
+   "type": "import_path",
+   "subject": {
+    "name": "OAuth2Auth",
+    "module": "auth"
+   },
+   "asserts": null,
+   "text": "`OAuth2Auth` can be imported from `google.adk.auth`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.auth.OAuth2Auth exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 238,
+   "type": "import_path",
+   "subject": {
+    "name": "service_account_dict_to_scheme_credential",
+    "module": "tools.openapi_tool.auth.auth_helpers"
+   },
+   "asserts": null,
+   "text": "`service_account_dict_to_scheme_credential` can be imported from `google.adk.tools.openapi_tool.auth.auth_helpers`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.openapi_tool.auth.auth_helpers.service_account_dict_to_scheme_credential exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 259,
+   "type": "import_path",
+   "subject": {
+    "name": "OpenIdConnectWithConfig",
+    "module": "auth.auth_schemes"
+   },
+   "asserts": null,
+   "text": "`OpenIdConnectWithConfig` can be imported from `google.adk.auth.auth_schemes`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.auth.auth_schemes.OpenIdConnectWithConfig exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 260,
+   "type": "import_path",
+   "subject": {
+    "name": "AuthCredential",
+    "module": "auth.auth_credential"
+   },
+   "asserts": null,
+   "text": "`AuthCredential` can be imported from `google.adk.auth.auth_credential`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.auth.auth_credential.AuthCredential exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 260,
+   "type": "import_path",
+   "subject": {
+    "name": "AuthCredentialTypes",
+    "module": "auth.auth_credential"
+   },
+   "asserts": null,
+   "text": "`AuthCredentialTypes` can be imported from `google.adk.auth.auth_credential`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.auth.auth_credential.AuthCredentialTypes exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 260,
+   "type": "import_path",
+   "subject": {
+    "name": "OAuth2Auth",
+    "module": "auth.auth_credential"
+   },
+   "asserts": null,
+   "text": "`OAuth2Auth` can be imported from `google.adk.auth.auth_credential`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.auth.auth_credential.OAuth2Auth exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 292,
+   "type": "import_path",
+   "subject": {
+    "name": "calendar_tool_set",
+    "module": "tools.google_api_tool"
+   },
+   "asserts": null,
+   "text": "`calendar_tool_set` can be imported from `google.adk.tools.google_api_tool`.",
+   "label": "FALSE",
+   "oracle_reason": "cannot import google.adk.tools.google_api_tool: ModuleNotFoundError"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 318,
+   "type": "import_path",
+   "subject": {
+    "name": "ServiceAccount",
+    "module": "auth.auth_credential"
+   },
+   "asserts": null,
+   "text": "`ServiceAccount` can be imported from `google.adk.auth.auth_credential`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.auth.auth_credential.ServiceAccount exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 319,
+   "type": "import_path",
+   "subject": {
+    "name": "service_account_scheme_credential",
+    "module": "tools.openapi_tool.auth.auth_helpers"
+   },
+   "asserts": null,
+   "text": "`service_account_scheme_credential` can be imported from `google.adk.tools.openapi_tool.auth.auth_helpers`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.openapi_tool.auth.auth_helpers.service_account_scheme_credential exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 461,
+   "type": "import_path",
+   "subject": {
+    "name": "Event",
+    "module": "events"
+   },
+   "asserts": null,
+   "text": "`Event` can be imported from `google.adk.events`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.events.Event exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 462,
+   "type": "import_path",
+   "subject": {
+    "name": "AuthConfig",
+    "module": "auth"
+   },
+   "asserts": null,
+   "text": "`AuthConfig` can be imported from `google.adk.auth`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.auth.AuthConfig exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 621,
+   "type": "import_path",
+   "subject": {
+    "name": "FunctionTool",
+    "module": "tools"
+   },
+   "asserts": null,
+   "text": "`FunctionTool` can be imported from `google.adk.tools`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.FunctionTool exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 621,
+   "type": "import_path",
+   "subject": {
+    "name": "ToolContext",
+    "module": "tools"
+   },
+   "asserts": null,
+   "text": "`ToolContext` can be imported from `google.adk.tools`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.tools.ToolContext exists"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 185,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "OpenAPIToolset",
+    "kwarg": "spec_str"
+   },
+   "asserts": null,
+   "text": "`OpenAPIToolset` accepts a `spec_str` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 185,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "OpenAPIToolset",
+    "kwarg": "spec_str_type"
+   },
+   "asserts": null,
+   "text": "`OpenAPIToolset` accepts a `spec_str_type` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 185,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "OpenAPIToolset",
+    "kwarg": "auth_scheme"
+   },
+   "asserts": null,
+   "text": "`OpenAPIToolset` accepts a `auth_scheme` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 185,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "OpenAPIToolset",
+    "kwarg": "auth_credential"
+   },
+   "asserts": null,
+   "text": "`OpenAPIToolset` accepts a `auth_credential` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 217,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "AuthCredential",
+    "kwarg": "auth_type"
+   },
+   "asserts": null,
+   "text": "`AuthCredential` accepts a `auth_type` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 217,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "AuthCredential",
+    "kwarg": "oauth2"
+   },
+   "asserts": null,
+   "text": "`AuthCredential` accepts a `oauth2` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 219,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "OAuth2Auth",
+    "kwarg": "client_id"
+   },
+   "asserts": null,
+   "text": "`OAuth2Auth` accepts a `client_id` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 219,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "OAuth2Auth",
+    "kwarg": "client_secret"
+   },
+   "asserts": null,
+   "text": "`OAuth2Auth` accepts a `client_secret` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 263,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "OpenIdConnectWithConfig",
+    "kwarg": "authorization_endpoint"
+   },
+   "asserts": null,
+   "text": "`OpenIdConnectWithConfig` accepts a `authorization_endpoint` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 263,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "OpenIdConnectWithConfig",
+    "kwarg": "token_endpoint"
+   },
+   "asserts": null,
+   "text": "`OpenIdConnectWithConfig` accepts a `token_endpoint` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 263,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "OpenIdConnectWithConfig",
+    "kwarg": "scopes"
+   },
+   "asserts": null,
+   "text": "`OpenIdConnectWithConfig` accepts a `scopes` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 324,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "ServiceAccount",
+    "kwarg": "use_default_credential"
+   },
+   "asserts": null,
+   "text": "`ServiceAccount` accepts a `use_default_credential` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 324,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "ServiceAccount",
+    "kwarg": "use_id_token"
+   },
+   "asserts": null,
+   "text": "`ServiceAccount` accepts a `use_id_token` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 324,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "ServiceAccount",
+    "kwarg": "audience"
+   },
+   "asserts": null,
+   "text": "`ServiceAccount` accepts a `audience` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 388,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "AuthCredential",
+    "kwarg": "google_credentials_config"
+   },
+   "asserts": null,
+   "text": "`AuthCredential` accepts a `google_credentials_config` argument.",
+   "label": "UNKNOWN",
+   "oracle_reason": "model_config extra=\"allow\" accepts anything"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 682,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "AuthConfig",
+    "kwarg": "auth_scheme"
+   },
+   "asserts": null,
+   "text": "`AuthConfig` accepts a `auth_scheme` argument.",
+   "label": "UNKNOWN",
+   "oracle_reason": "class not uniquely importable"
+  },
+  {
+   "page": "docs/tools-custom/authentication.md",
+   "line": 682,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "AuthConfig",
+    "kwarg": "raw_auth_credential"
+   },
+   "asserts": null,
+   "text": "`AuthConfig` accepts a `raw_auth_credential` argument.",
+   "label": "UNKNOWN",
+   "oracle_reason": "class not uniquely importable"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 102,
+   "type": "import_path",
+   "subject": {
+    "name": "LlmAgent",
+    "module": "agents"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` can be imported from `google.adk.agents`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.LlmAgent exists"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 103,
+   "type": "import_path",
+   "subject": {
+    "name": "GkeCodeExecutor",
+    "module": "code_executors"
+   },
+   "asserts": null,
+   "text": "`GkeCodeExecutor` can be imported from `google.adk.code_executors`.",
+   "label": "UNKNOWN",
+   "oracle_reason": "oracle error: ImportError: GkeCodeExecutor requires additional dependencies. Please ins"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 104,
+   "type": "import_path",
+   "subject": {
+    "name": "CodeExecutionInput",
+    "module": "code_executors"
+   },
+   "asserts": null,
+   "text": "`CodeExecutionInput` can be imported from `google.adk.code_executors`.",
+   "label": "FALSE",
+   "oracle_reason": "google.adk.code_executors has no attribute CodeExecutionInput"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 105,
+   "type": "import_path",
+   "subject": {
+    "name": "InvocationContext",
+    "module": "agents.invocation_context"
+   },
+   "asserts": null,
+   "text": "`InvocationContext` can be imported from `google.adk.agents.invocation_context`.",
+   "label": "TRUE",
+   "oracle_reason": "google.adk.agents.invocation_context.InvocationContext exists"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 109,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "GkeCodeExecutor",
+    "kwarg": "namespace"
+   },
+   "asserts": null,
+   "text": "`GkeCodeExecutor` accepts a `namespace` argument.",
+   "label": "UNKNOWN",
+   "oracle_reason": "oracle error: ImportError: GkeCodeExecutor requires additional dependencies. Please ins"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 109,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "GkeCodeExecutor",
+    "kwarg": "executor_type"
+   },
+   "asserts": null,
+   "text": "`GkeCodeExecutor` accepts a `executor_type` argument.",
+   "label": "UNKNOWN",
+   "oracle_reason": "oracle error: ImportError: GkeCodeExecutor requires additional dependencies. Please ins"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 109,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "GkeCodeExecutor",
+    "kwarg": "sandbox_template"
+   },
+   "asserts": null,
+   "text": "`GkeCodeExecutor` accepts a `sandbox_template` argument.",
+   "label": "UNKNOWN",
+   "oracle_reason": "oracle error: ImportError: GkeCodeExecutor requires additional dependencies. Please ins"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 109,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "GkeCodeExecutor",
+    "kwarg": "sandbox_gateway_name"
+   },
+   "asserts": null,
+   "text": "`GkeCodeExecutor` accepts a `sandbox_gateway_name` argument.",
+   "label": "UNKNOWN",
+   "oracle_reason": "oracle error: ImportError: GkeCodeExecutor requires additional dependencies. Please ins"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 122,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "name"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `name` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 122,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "model"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `model` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 122,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "instruction"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `instruction` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 122,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "LlmAgent",
+    "kwarg": "code_executor"
+   },
+   "asserts": null,
+   "text": "`LlmAgent` accepts a `code_executor` argument.",
+   "label": "TRUE",
+   "oracle_reason": "declared field"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 118,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "CodeExecutionInput",
+    "kwarg": "code"
+   },
+   "asserts": null,
+   "text": "`CodeExecutionInput` accepts a `code` argument.",
+   "label": "TRUE",
+   "oracle_reason": "in __init__ signature"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 140,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "GkeCodeExecutor",
+    "kwarg": "timeout_seconds"
+   },
+   "asserts": null,
+   "text": "`GkeCodeExecutor` accepts a `timeout_seconds` argument.",
+   "label": "UNKNOWN",
+   "oracle_reason": "oracle error: ImportError: GkeCodeExecutor requires additional dependencies. Please ins"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 140,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "GkeCodeExecutor",
+    "kwarg": "cpu_limit"
+   },
+   "asserts": null,
+   "text": "`GkeCodeExecutor` accepts a `cpu_limit` argument.",
+   "label": "UNKNOWN",
+   "oracle_reason": "oracle error: ImportError: GkeCodeExecutor requires additional dependencies. Please ins"
+  },
+  {
+   "page": "docs/integrations/gke-code-executor.md",
+   "line": 140,
+   "type": "constructor_kwarg",
+   "subject": {
+    "class": "GkeCodeExecutor",
+    "kwarg": "mem_limit"
+   },
+   "asserts": null,
+   "text": "`GkeCodeExecutor` accepts a `mem_limit` argument.",
+   "label": "UNKNOWN",
+   "oracle_reason": "oracle error: ImportError: GkeCodeExecutor requires additional dependencies. Please ins"
+  }
+ ]
+}

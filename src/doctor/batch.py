@@ -19,6 +19,7 @@ from pathlib import Path
 
 from doctor import check as _check
 from doctor import csv_report, validate
+from doctor import version as _version
 from doctor.extract import patterns
 
 
@@ -70,6 +71,7 @@ async def run(
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
 
+    print(f"  variant: {_version.describe()}")
     started = time.time()
     all_rows: list[dict] = []
     per_page = []

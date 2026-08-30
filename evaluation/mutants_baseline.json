@@ -1,0 +1,59 @@
+{
+ "label": "BASELINE (occurrence-aware)",
+ "seeded": 64,
+ "detected": 60,
+ "detection_rate": 0.9375,
+ "false_alarms": 0,
+ "by_kind": {
+  "required_flip": {
+   "total": 3,
+   "caught": 2
+  },
+  "symbol_renamed": {
+   "total": 31,
+   "caught": 29
+  },
+  "default_changed": {
+   "total": 1,
+   "caught": 1
+  },
+  "module_moved": {
+   "total": 29,
+   "caught": 28
+  }
+ },
+ "missed": [
+  {
+   "kind": "required_flip",
+   "line": 38,
+   "was": "Required",
+   "now": "Optional",
+   "before": "- **`model` (Required):** Specify the underlying LLM that will power this",
+   "page": "docs/agents/llm-agents.md"
+  },
+  {
+   "kind": "module_moved",
+   "line": 191,
+   "was": "google.adk.agents.run_config",
+   "now": "google.adk.agents.run_config.relocated_xyzzy",
+   "before": "from google.adk.agents.run_config import RunConfig, StreamingMode",
+   "page": "docs/runtime/runconfig.md"
+  },
+  {
+   "kind": "symbol_renamed",
+   "line": 307,
+   "was": "ToolContext",
+   "now": "ToolContextXyzzy",
+   "before": "from google.adk.tools import ToolContext",
+   "page": "docs/tools-custom/function-tools.md"
+  },
+  {
+   "kind": "symbol_renamed",
+   "line": 198,
+   "was": "OpenAPIToolset",
+   "now": "OpenAPIToolsetXyzzy",
+   "before": "from google.adk.tools.openapi_tool.openapi_spec_parser.openapi_toolset import OpenAPIToolset",
+   "page": "docs/tools-custom/authentication.md"
+  }
+ ]
+}

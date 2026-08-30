@@ -131,6 +131,42 @@ export GOOGLE_CLOUD_LOCATION=global
 
 ## Use
 
+The quickest way is the shell wrapper. Give it a docs root, a source root and
+one or more pages:
+
+```bash
+./doctor.sh --docs ../adk-docs --src ../adk-python/src/google/adk \
+    docs/agents/llm-agents.md docs/runtime/runconfig.md
+
+# every page under --docs
+./doctor.sh --docs ../adk-docs --src ../adk-python/src/google/adk --all -o nightly
+
+# with the ADK agent as well
+./doctor.sh --docs ../adk-docs --src ../adk-python/src/google/adk \
+    --tests ../adk-python/tests --agent docs/agents/llm-agents.md
+```
+
+Pages are checked concurrently. Three files land in the output directory:
+
+| File | What it is |
+|---|---|
+| `findings.csv` | Every claim, one row. **The record.** |
+| `report.html` | Generated *from* the CSV, for a human to read |
+| `summary.json` | Counts and timing |
+
+The CSV is the source of truth and the HTML is a view of it — rendered from the
+file on disk, not from memory, so the two can never quietly disagree.
+Regenerate the report at any time:
+
+```bash
+python -m doctor.csv_report out/findings.csv -o out/report.html
+```
+
+That also means the CSV is the thing to archive, diff between runs, or load into
+a sheet.
+
+### The pieces on their own
+
 ```bash
 # 1. read the codebase
 doctor index /path/to/pkg/src -o code_map.json

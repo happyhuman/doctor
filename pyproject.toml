@@ -30,6 +30,9 @@ dependencies = []
 [project.optional-dependencies]
 # Only the claim extractor, the judge and the probe need a model.
 llm = ["google-genai>=1.0.0"]
+# Doctor as an ADK agent: the deterministic checkers become tools, so the model
+# can only obtain a verdict by calling one.
+adk = ["google-adk>=1.0.0", "google-genai>=1.0.0"]
 dev = ["pytest>=7.0", "ruff>=0.4"]
 
 [project.scripts]

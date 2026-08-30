@@ -53,6 +53,46 @@ One Code Map format serves every language, so adding a language means writing a
 new producer — never changing a consumer. Python, Kotlin, Java and Go are
 implemented.
 
+## As an ADK agent
+
+Doctor also runs as a [Google ADK](https://github.com/google/adk-python) agent,
+and this is where the design rule stops being a convention and becomes
+structural: **the deterministic checkers are the tools.** A tool returns a
+verdict; the agent can only obtain one by calling a tool. There is no path by
+which the model states a verdict of its own.
+
+```python
+from doctor.agent import configure, check_page
+
+configure(code_map_path="code_map.json",
+          src_root="adk-python/src/google/adk",
+          tests_root="adk-python/tests")
+
+report = await check_page("docs/agents/llm-agents.md", docs_root="adk-docs")
+```
+
+Nine tools, in two groups:
+
+| Settle a claim | Gather evidence |
+|---|---|
+| `check_field_requirement` | `read_source` |
+| `check_field_default` | `find_call_sites` |
+| `check_import` | `find_tests` |
+| `check_constructor_argument` | `run_probe` |
+| `check_symbol_exists` | |
+
+`run_probe` is the interesting one. Rather than reasoning about what code would
+do, the agent writes a short script that *observes* what it does, runs it
+against the real package, and reads the output. Imports outside a small
+allowlist are refused and the whole thing runs in a subprocess with a timeout.
+
+```bash
+pip install -e ".[adk]"
+export GOOGLE_GENAI_USE_VERTEXAI=1
+export GOOGLE_CLOUD_PROJECT=your-project
+export GOOGLE_CLOUD_LOCATION=global
+```
+
 ## Install
 
 ```bash

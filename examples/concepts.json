@@ -1,0 +1,8 @@
+[
+  {"name": "LLM agent",
+   "classes": {"python": "LlmAgent", "java": "LlmAgent",
+               "kotlin": "LlmAgent", "go": "Config@llmagent/llmagent.go"}},
+  {"name": "Run configuration",
+   "classes": {"python": "RunConfig", "java": "RunConfig",
+               "kotlin": "RunConfig", "go": "RunConfig"}}
+]

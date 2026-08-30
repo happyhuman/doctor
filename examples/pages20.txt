@@ -1,0 +1,22 @@
+# the 6 pages hand-checked earlier — 5 known real bugs live here
+docs/agents/llm-agents.md
+docs/runtime/runconfig.md
+docs/callbacks/types-of-callbacks.md
+docs/tools-custom/function-tools.md
+docs/sessions/state.md
+docs/get-started/python.md
+# core concept pages
+docs/agents/custom-agents.md
+docs/agents/routing.md
+docs/agents/workflow-agents/loop-agents.md
+docs/agents/workflow-agents/sequential-agents.md
+docs/sessions/index.md
+docs/sessions/memory.md
+docs/artifacts/index.md
+docs/context/index.md
+docs/events/index.md
+docs/runtime/index.md
+docs/callbacks/design-patterns-and-best-practices.md
+docs/agents/config.md
+docs/tools-custom/authentication.md
+docs/plugins/index.md

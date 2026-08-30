@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - run: pip install -e ".[dev]"
+
+      # The deterministic half is stdlib-only, so it must import and run with no
+      # extras installed at all. If this breaks, the "no credentials required"
+      # promise in the README is no longer true.
+      - name: Import without the llm extra
+        run: python -c "from doctor import check, validate, report, divergence"
+
+      - run: ruff check src tests
+
+      # Tests needing a codebase to index build one from a real checkout.
+      - name: Clone a codebase to index
+        run: git clone --depth 1 https://github.com/google/adk-python.git /tmp/adk-python
+
+      - name: Test
+        run: pytest -q
+        env:
+          DOCTOR_TEST_SRC: /tmp/adk-python/src/google/adk

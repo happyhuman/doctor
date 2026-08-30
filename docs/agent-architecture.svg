@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="860" viewBox="0 0 1240 860" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8b939d"/>
+    </marker>
+    <marker id="pu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8b6db8"/>
+    </marker>
+    <marker id="gr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3f8c62"/>
+    </marker>
+  </defs>
+  <rect width="1240" height="860" fill="#fff"/>
+
+  <text x="44" y="44" font-size="22" font-weight="700" fill="#1f2933">Doctor, as an ADK agent</text>
+  <text x="44" y="70" font-size="14.5" fill="#5c6773">The model finds the questions. The tools answer them. That split is wiring, not wording.</text>
+
+  <!-- ============== INPUT ============== -->
+  <rect x="44" y="100" width="212" height="74" rx="10" fill="#fffdf5" stroke="#d9c78f" stroke-width="1.8"/>
+  <text x="150" y="128" font-size="13" font-weight="700" fill="#2b3440" text-anchor="middle">A DOC PAGE</text>
+  <text x="150" y="149" font-size="11.5" fill="#7a6a3a" text-anchor="middle">llm-agents.md</text>
+  <text x="150" y="165" font-size="11" fill="#9a8a5a" text-anchor="middle">numbered, line by line</text>
+
+  <line x1="260" y1="137" x2="298" y2="137" stroke="#8b939d" stroke-width="2" marker-end="url(#g)"/>
+
+  <!-- ============== AGENT ============== -->
+  <rect x="302" y="96" width="300" height="128" rx="12" fill="#f6f1fb" stroke="#8b6db8" stroke-width="2.4"/>
+  <text x="452" y="124" font-size="14" font-weight="700" fill="#2b3440" text-anchor="middle">THE ADK AGENT</text>
+  <text x="452" y="144" font-size="11.5" fill="#6b5580" text-anchor="middle">gemini-3.7-flash</text>
+  <line x1="326" y1="156" x2="578" y2="156" stroke="#d8c9ea"/>
+  <text x="452" y="176" font-size="12" fill="#4a3d5c" text-anchor="middle">reads the page</text>
+  <text x="452" y="194" font-size="12" fill="#4a3d5c" text-anchor="middle">works out what is being claimed</text>
+  <text x="452" y="212" font-size="12" font-weight="600" fill="#6b3fa0" text-anchor="middle">picks a tool. never rules.</text>
+
+  <!-- the constraint callout -->
+  <rect x="640" y="96" width="300" height="128" rx="12" fill="#fff" stroke="#b3261e" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="664" y="122" font-size="11.5" font-weight="700" fill="#b3261e" letter-spacing="1.1">WHY THIS IS SAFE</text>
+  <text x="664" y="147" font-size="12.5" fill="#3a4450">The agent has no way to say</text>
+  <text x="664" y="166" font-size="12.5" font-weight="700" fill="#b3261e">MATCH or MISMATCH itself.</text>
+  <text x="664" y="188" font-size="12.5" fill="#3a4450">A verdict only exists as a tool's</text>
+  <text x="664" y="206" font-size="12.5" fill="#3a4450">return value. That is enforced by</text>
+  <text x="664" y="206" font-size="12.5" fill="#3a4450"> </text>
+  <text x="664" y="216" font-size="12.5" fill="#3a4450"> </text>
+  <text x="664" y="216" font-size="12.5" font-style="italic" fill="#7a5442">the wiring, not the prompt.</text>
+
+  <!-- fan out -->
+  <line x1="452" y1="228" x2="452" y2="256" stroke="#8b6db8" stroke-width="2"/>
+  <line x1="196" y1="256" x2="1040" y2="256" stroke="#8b6db8" stroke-width="2"/>
+  <line x1="196" y1="256" x2="196" y2="296" stroke="#8b6db8" stroke-width="2" marker-end="url(#pu)"/>
+  <line x1="1040" y1="256" x2="1040" y2="296" stroke="#8b6db8" stroke-width="2" marker-end="url(#pu)"/>
+
+  <text x="210" y="278" font-size="11.5" font-style="italic" fill="#6b5580">a structural claim</text>
+  <text x="800" y="278" font-size="11.5" font-style="italic" fill="#6b5580">a claim about behaviour</text>
+
+  <!-- ============== SETTLING TOOLS ============== -->
+  <rect x="44" y="300" width="472" height="230" rx="12" fill="#f2f9f5" stroke="#3f8c62" stroke-width="2.2"/>
+  <text x="68" y="328" font-size="11.5" font-weight="700" fill="#2f7d54" letter-spacing="1.2">TOOLS THAT SETTLE A CLAIM</text>
+  <text x="68" y="347" font-size="11.5" fill="#3d6b52">plain Python. no model. same answer every time.</text>
+
+  <rect x="68" y="360" width="424" height="26" rx="5" fill="#fff" stroke="#bcd9c8"/>
+  <text x="80" y="378" font-size="12" font-family="ui-monospace,Menlo,monospace" fill="#2b3440">check_field_requirement</text>
+  <text x="330" y="378" font-size="11" fill="#5c6773">is it required?</text>
+
+  <rect x="68" y="392" width="424" height="26" rx="5" fill="#fff" stroke="#bcd9c8"/>
+  <text x="80" y="410" font-size="12" font-family="ui-monospace,Menlo,monospace" fill="#2b3440">check_field_default</text>
+  <text x="330" y="410" font-size="11" fill="#5c6773">what is the default?</text>
+
+  <rect x="68" y="424" width="424" height="26" rx="5" fill="#fff" stroke="#bcd9c8"/>
+  <text x="80" y="442" font-size="12" font-family="ui-monospace,Menlo,monospace" fill="#2b3440">check_import</text>
+  <text x="330" y="442" font-size="11" fill="#5c6773">can you import it?</text>
+
+  <rect x="68" y="456" width="424" height="26" rx="5" fill="#fff" stroke="#bcd9c8"/>
+  <text x="80" y="474" font-size="12" font-family="ui-monospace,Menlo,monospace" fill="#2b3440">check_constructor_argument</text>
+  <text x="330" y="474" font-size="11" fill="#5c6773">does it take that kwarg?</text>
+
+  <rect x="68" y="488" width="424" height="26" rx="5" fill="#fff" stroke="#bcd9c8"/>
+  <text x="80" y="506" font-size="12" font-family="ui-monospace,Menlo,monospace" fill="#2b3440">check_symbol_exists</text>
+  <text x="330" y="506" font-size="11" fill="#5c6773">does the name exist?</text>
+
+  <!-- ============== EVIDENCE TOOLS ============== -->
+  <rect x="546" y="300" width="480" height="230" rx="12" fill="#fdfaf3" stroke="#c9a227" stroke-width="2.2"/>
+  <text x="570" y="328" font-size="11.5" font-weight="700" fill="#96731a" letter-spacing="1.2">TOOLS THAT GATHER EVIDENCE</text>
+  <text x="570" y="347" font-size="11.5" fill="#8a6d3b">these settle nothing. the agent reads them, then judges.</text>
+
+  <rect x="570" y="360" width="432" height="26" rx="5" fill="#fff" stroke="#e2d2a0"/>
+  <text x="582" y="378" font-size="12" font-family="ui-monospace,Menlo,monospace" fill="#2b3440">read_source</text>
+  <text x="770" y="378" font-size="11" fill="#5c6773">the declaration</text>
+
+  <rect x="570" y="392" width="432" height="26" rx="5" fill="#fff" stroke="#e2d2a0"/>
+  <text x="582" y="410" font-size="12" font-family="ui-monospace,Menlo,monospace" fill="#2b3440">find_call_sites</text>
+  <text x="770" y="410" font-size="11" fill="#5c6773">where behaviour is decided</text>
+
+  <rect x="570" y="424" width="432" height="26" rx="5" fill="#fff" stroke="#e2d2a0"/>
+  <text x="582" y="442" font-size="12" font-family="ui-monospace,Menlo,monospace" fill="#2b3440">find_tests</text>
+  <text x="770" y="442" font-size="11" fill="#5c6773">an assertion about behaviour</text>
+
+  <rect x="570" y="456" width="432" height="58" rx="5" fill="#fff8e6" stroke="#c9a227" stroke-width="1.8"/>
+  <text x="582" y="476" font-size="12" font-weight="700" font-family="ui-monospace,Menlo,monospace" fill="#2b3440">run_probe</text>
+  <text x="770" y="476" font-size="11" font-weight="600" fill="#96731a">the strongest evidence</text>
+  <text x="582" y="496" font-size="11" fill="#5c6773">the agent writes a script, it runs against the real package,</text>
+  <text x="582" y="510" font-size="11" fill="#5c6773">and the agent reads what actually happened</text>
+
+  <!-- probe detail -->
+  <rect x="1046" y="300" width="150" height="230" rx="10" fill="#f7f8fa" stroke="#dfe3e8" stroke-width="1.5"/>
+  <text x="1062" y="326" font-size="10.5" font-weight="700" fill="#5c6773" letter-spacing="1">PROBE OUTPUT</text>
+  <text x="1062" y="350" font-size="9.5" font-family="ui-monospace,Menlo,monospace" fill="#2f7d54">OBSERVED:</text>
+  <text x="1062" y="364" font-size="9.5" font-family="ui-monospace,Menlo,monospace" fill="#3a4450">model default</text>
+  <text x="1062" y="377" font-size="9.5" font-family="ui-monospace,Menlo,monospace" fill="#3a4450">is ''</text>
+  <text x="1062" y="398" font-size="9.5" font-family="ui-monospace,Menlo,monospace" fill="#2f7d54">OBSERVED:</text>
+  <text x="1062" y="412" font-size="9.5" font-family="ui-monospace,Menlo,monospace" fill="#3a4450">is_required</text>
+  <text x="1062" y="425" font-size="9.5" font-family="ui-monospace,Menlo,monospace" fill="#3a4450">= False</text>
+  <text x="1062" y="452" font-size="10" fill="#8a6d3b" font-style="italic">imports are</text>
+  <text x="1062" y="466" font-size="10" fill="#8a6d3b" font-style="italic">allowlisted;</text>
+  <text x="1062" y="480" font-size="10" fill="#8a6d3b" font-style="italic">runs in a</text>
+  <text x="1062" y="494" font-size="10" fill="#8a6d3b" font-style="italic">subprocess</text>
+  <text x="1062" y="508" font-size="10" fill="#8a6d3b" font-style="italic">with a timeout</text>
+
+  <!-- ============== WHAT THE TOOLS READ ============== -->
+  <line x1="280" y1="534" x2="280" y2="566" stroke="#3f8c62" stroke-width="2" marker-end="url(#gr)"/>
+  <line x1="786" y1="534" x2="786" y2="566" stroke="#c9a227" stroke-width="2" marker-end="url(#g)"/>
+
+  <rect x="44" y="570" width="982" height="88" rx="12" fill="#eef4ff" stroke="#4a6fa5" stroke-width="2"/>
+  <text x="68" y="596" font-size="11.5" font-weight="700" fill="#3f6398" letter-spacing="1.2">WHAT THE TOOLS ACTUALLY READ</text>
+  <text x="68" y="622" font-size="12.5" fill="#2b3440"><tspan font-weight="700">The Code Map</tspan> — every class, field and function; its default, whether it is required, and where it lives.</text>
+  <text x="68" y="642" font-size="12.5" fill="#2b3440">Built by parsing source, never by importing it. One format for Python, Kotlin, Java and Go — plus the test suite, and the live package.</text>
+
+  <!-- ============== OUTPUT ============== -->
+  <line x1="535" y1="662" x2="535" y2="692" stroke="#8b939d" stroke-width="2" marker-end="url(#g)"/>
+
+  <rect x="44" y="696" width="982" height="130" rx="12" fill="#fff" stroke="#dfe3e8" stroke-width="1.8"/>
+  <text x="68" y="722" font-size="11.5" font-weight="700" fill="#5c6773" letter-spacing="1.2">WHAT COMES BACK — one block per claim, four possible endings</text>
+
+  <rect x="68" y="734" width="228" height="30" rx="6" fill="#ecf7f0" stroke="#1e6b3a" stroke-width="1.8"/>
+  <text x="182" y="754" font-size="12" font-weight="700" fill="#1e6b3a" text-anchor="middle">MATCH</text>
+  <rect x="306" y="734" width="228" height="30" rx="6" fill="#fdecea" stroke="#b3261e" stroke-width="1.8"/>
+  <text x="420" y="754" font-size="12" font-weight="700" fill="#b3261e" text-anchor="middle">MISMATCH</text>
+  <rect x="544" y="734" width="228" height="30" rx="6" fill="#fff6e5" stroke="#a15c00" stroke-width="1.8"/>
+  <text x="658" y="754" font-size="12" font-weight="700" fill="#a15c00" text-anchor="middle">UNRESOLVED</text>
+  <rect x="782" y="734" width="220" height="30" rx="6" fill="#f4f5f7" stroke="#5f6773" stroke-width="1.8"/>
+  <text x="892" y="754" font-size="12" font-weight="700" fill="#5f6773" text-anchor="middle">NOT CHECKED</text>
+
+  <text x="68" y="788" font-size="12" fill="#4b5563"><tspan font-weight="700">MISMATCH</tspan> means two artifacts disagree — not that the page is wrong. Sometimes the code is at fault, sometimes you checked the wrong source.</text>
+  <text x="68" y="808" font-size="12" fill="#4b5563">Every row carries the file and line that settles it, a confidence level, and the reason for that confidence. <tspan font-style="italic" fill="#a15c00">Abstaining is a correct answer.</tspan></text>
+
+  <!-- real result -->
+  <rect x="1046" y="570" width="150" height="256" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.8"/>
+  <text x="1062" y="596" font-size="10.5" font-weight="700" fill="#b3261e" letter-spacing="1">A REAL FINDING</text>
+  <text x="1062" y="618" font-size="10" fill="#7a3a33">llm-agents.md:38</text>
+  <text x="1062" y="640" font-size="10.5" fill="#2b3440">the page says</text>
+  <text x="1062" y="654" font-size="10.5" font-weight="700" fill="#2b3440">model is</text>
+  <text x="1062" y="668" font-size="10.5" font-weight="700" fill="#2b3440">(Required)</text>
+  <text x="1062" y="692" font-size="10.5" fill="#2b3440">the code says</text>
+  <text x="1062" y="708" font-size="9.5" font-family="ui-monospace,Menlo,monospace" fill="#b3261e">model: ... = ''</text>
+  <text x="1062" y="730" font-size="10" fill="#7a3a33">llm_agent.py:285</text>
+  <line x1="1062" y1="744" x2="1180" y2="744" stroke="#e8c4bf"/>
+  <text x="1062" y="764" font-size="10" font-style="italic" fill="#7a3a33">found by the</text>
+  <text x="1062" y="778" font-size="10" font-style="italic" fill="#7a3a33">agent calling a</text>
+  <text x="1062" y="792" font-size="10" font-style="italic" fill="#7a3a33">tool — not by</text>
+  <text x="1062" y="806" font-size="10" font-style="italic" fill="#7a3a33">reasoning about</text>
+  <text x="1062" y="820" font-size="10" font-style="italic" fill="#7a3a33">what it knows</text>
+</svg>

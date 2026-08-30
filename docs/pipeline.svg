@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="720" viewBox="0 0 1180 720" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8b939d"/>
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4a9c6d"/>
+    </marker>
+  </defs>
+  <rect width="1180" height="720" fill="#fff"/>
+
+  <text x="40" y="42" font-size="21" font-weight="700" fill="#1f2933">How it works</text>
+  <text x="40" y="66" font-size="14" fill="#5c6773">The model finds the questions. The code answers them.</text>
+
+  <!-- ============ SOURCES OF TRUTH ============ -->
+  <rect x="40" y="92" width="252" height="286" rx="12" fill="#f4f7fb" stroke="#ccd7e6" stroke-width="1.5"/>
+  <text x="62" y="121" font-size="11.5" font-weight="700" fill="#3f6398" letter-spacing="1.3">SOURCES OF TRUTH</text>
+
+  <rect x="62" y="136" width="120" height="27" rx="6" fill="#fff" stroke="#4a6fa5" stroke-width="1.8"/>
+  <text x="122" y="154" font-size="12.5" font-weight="600" fill="#2b3440" text-anchor="middle">adk-python</text>
+  <text x="192" y="154" font-size="10.5" fill="#4a6fa5">phase 1</text>
+
+  <rect x="62" y="170" width="120" height="94" rx="6" fill="#fff" stroke="#b9c4d2" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="122" y="189" font-size="12.5" fill="#4b5563" text-anchor="middle">adk-java</text>
+  <text x="122" y="208" font-size="12.5" fill="#4b5563" text-anchor="middle">adk-kotlin</text>
+  <text x="122" y="227" font-size="12.5" fill="#4b5563" text-anchor="middle">adk-go</text>
+  <text x="122" y="246" font-size="12.5" fill="#4b5563" text-anchor="middle">adk-typescript</text>
+  <text x="192" y="215" font-size="10.5" fill="#8a929c">phase 2</text>
+
+  <rect x="62" y="278" width="120" height="27" rx="6" fill="#fff" stroke="#4a6fa5" stroke-width="1.8"/>
+  <text x="122" y="296" font-size="12.5" font-weight="600" fill="#2b3440" text-anchor="middle">Google Sheet</text>
+
+  <text x="62" y="335" font-size="11.5" fill="#5c6773">Each one is read by its own</text>
+  <text x="62" y="352" font-size="11.5" fill="#5c6773">indexer into a single shared</text>
+  <text x="62" y="369" font-size="11.5" fill="#5c6773">format.</text>
+
+  <!-- arrow to code map -->
+  <line x1="296" y1="222" x2="336" y2="222" stroke="#8b939d" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- ============ CODE MAP ============ -->
+  <rect x="340" y="150" width="176" height="144" rx="10" fill="#eef4ff" stroke="#4a6fa5" stroke-width="2"/>
+  <text x="428" y="177" font-size="13.5" font-weight="700" fill="#2b3440" text-anchor="middle">CODE MAP</text>
+  <text x="428" y="196" font-size="11" fill="#5c6773" text-anchor="middle">one format, all sources</text>
+  <line x1="360" y1="208" x2="496" y2="208" stroke="#c3d0e4"/>
+  <text x="360" y="227" font-size="11.5" fill="#3a4450">every class + field</text>
+  <text x="360" y="245" font-size="11.5" fill="#3a4450">defaults, required?</text>
+  <text x="360" y="263" font-size="11.5" fill="#3a4450">file + line number</text>
+  <text x="360" y="281" font-size="11.5" fill="#3a4450">aliases, inheritance</text>
+
+  <!-- ============ DOC SIDE ============ -->
+  <rect x="612" y="92" width="230" height="72" rx="10" fill="#fffdf5" stroke="#d9c78f" stroke-width="1.8"/>
+  <text x="727" y="120" font-size="13.5" font-weight="700" fill="#2b3440" text-anchor="middle">A MARKDOWN PAGE</text>
+  <text x="727" y="141" font-size="11.5" fill="#7a6a3a" text-anchor="middle">llm-agents.md</text>
+
+  <line x1="727" y1="168" x2="727" y2="192" stroke="#8b939d" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="612" y="196" width="230" height="60" rx="10" fill="#f6f1fb" stroke="#a98cc4" stroke-width="1.8"/>
+  <text x="727" y="219" font-size="13" font-weight="700" fill="#2b3440" text-anchor="middle">CLAIM EXTRACTOR</text>
+  <text x="727" y="238" font-size="11" fill="#6b5580" text-anchor="middle">a model — the only one here</text>
+  <text x="858" y="222" font-size="10.5" fill="#8a7a9c">finds claims,</text>
+  <text x="858" y="238" font-size="10.5" fill="#8a7a9c">never judges them</text>
+
+  <line x1="727" y1="260" x2="727" y2="284" stroke="#8b939d" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="612" y="288" width="230" height="56" rx="10" fill="#fff" stroke="#b9c4d2" stroke-width="1.8"/>
+  <text x="727" y="310" font-size="13" font-weight="700" fill="#2b3440" text-anchor="middle">VALIDATOR</text>
+  <text x="727" y="330" font-size="11" fill="#5c6773" text-anchor="middle">throws away anything invented</text>
+  <text x="858" y="316" font-size="10.5" fill="#8a929c">bad line numbers,</text>
+  <text x="858" y="332" font-size="10.5" fill="#8a929c">quotes that aren't real</text>
+
+  <!-- join into checker -->
+  <line x1="428" y1="300" x2="428" y2="392" stroke="#8b939d" stroke-width="2"/>
+  <line x1="428" y1="392" x2="556" y2="392" stroke="#8b939d" stroke-width="2"/>
+  <line x1="727" y1="348" x2="727" y2="392" stroke="#8b939d" stroke-width="2"/>
+  <line x1="727" y1="392" x2="700" y2="392" stroke="#8b939d" stroke-width="2"/>
+  <line x1="556" y1="392" x2="700" y2="392" stroke="#8b939d" stroke-width="2"/>
+  <line x1="628" y1="392" x2="628" y2="418" stroke="#8b939d" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- ============ CHECKER ============ -->
+  <rect x="352" y="422" width="552" height="146" rx="12" fill="#f2f9f5" stroke="#8dc4a6" stroke-width="2"/>
+  <text x="376" y="450" font-size="11.5" font-weight="700" fill="#2f7d54" letter-spacing="1.3">THE CHECKER &#183; settles each claim</text>
+
+  <rect x="376" y="462" width="240" height="86" rx="8" fill="#fff" stroke="#4a9c6d" stroke-width="2"/>
+  <text x="496" y="484" font-size="13" font-weight="700" fill="#2b3440" text-anchor="middle">Look it up</text>
+  <text x="496" y="503" font-size="11" fill="#4b5563" text-anchor="middle">plain code, no model</text>
+  <text x="496" y="521" font-size="11" fill="#4b5563" text-anchor="middle">exact and repeatable</text>
+  <text x="496" y="539" font-size="11" font-weight="600" fill="#2f7d54" text-anchor="middle">can reach HIGH confidence</text>
+
+  <rect x="640" y="462" width="240" height="86" rx="8" fill="#fff" stroke="#a98cc4" stroke-width="2"/>
+  <text x="760" y="484" font-size="13" font-weight="700" fill="#2b3440" text-anchor="middle">Two models judge</text>
+  <text x="760" y="503" font-size="11" fill="#4b5563" text-anchor="middle">different families, not versions</text>
+  <text x="760" y="521" font-size="11" fill="#4b5563" text-anchor="middle">they disagree &#8594; a human decides</text>
+  <text x="760" y="539" font-size="11" font-weight="600" fill="#6b5580" text-anchor="middle">MEDIUM at best, never HIGH</text>
+
+  <line x1="628" y1="572" x2="628" y2="600" stroke="#4a9c6d" stroke-width="2" marker-end="url(#ag)"/>
+
+  <!-- ============ REPORT ============ -->
+  <rect x="352" y="604" width="552" height="76" rx="10" fill="#fff" stroke="#4a9c6d" stroke-width="2"/>
+  <text x="628" y="628" font-size="13.5" font-weight="700" fill="#2b3440" text-anchor="middle">REPORT</text>
+  <text x="628" y="650" font-size="12" fill="#3a4450" text-anchor="middle">MATCH &#183; MISMATCH &#183; UNRESOLVED &#183; NOT CHECKED</text>
+  <text x="628" y="669" font-size="11" fill="#5c6773" text-anchor="middle">every row carries its evidence, a confidence level, and how it was settled</text>
+
+  <!-- ============ PHASE 2 SIDE OUTPUT ============ -->
+  <line x1="428" y1="300" x2="428" y2="330" stroke="#b9c4d2" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="428" y1="330" x2="120" y2="330" stroke="#b9c4d2" stroke-width="0"/>
+  <rect x="948" y="150" width="196" height="144" rx="10" fill="#faf7ee" stroke="#d9c78f" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text x="1046" y="177" font-size="12.5" font-weight="700" fill="#7a6a3a" text-anchor="middle">DIVERGENCE REPORT</text>
+  <text x="1046" y="196" font-size="10.5" fill="#8a7a5a" text-anchor="middle">phase 2</text>
+  <line x1="968" y1="208" x2="1124" y2="208" stroke="#e0d6b8"/>
+  <text x="968" y="228" font-size="11.5" fill="#3a4450">compare the five</text>
+  <text x="968" y="246" font-size="11.5" fill="#3a4450">maps to each other</text>
+  <text x="968" y="270" font-size="11.5" font-style="italic" fill="#7a6a3a">goes to the language</text>
+  <text x="968" y="286" font-size="11.5" font-style="italic" fill="#7a6a3a">teams, not the writers</text>
+  <line x1="520" y1="200" x2="944" y2="200" stroke="#d9c78f" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+</svg>

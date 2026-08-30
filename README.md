@@ -55,6 +55,8 @@ implemented.
 
 ## As an ADK agent
 
+![How the agent works](docs/agent-architecture.png)
+
 Doctor also runs as a [Google ADK](https://github.com/google/adk-python) agent,
 and this is where the design rule stops being a convention and becomes
 structural: **the deterministic checkers are the tools.** A tool returns a
